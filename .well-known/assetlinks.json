@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.eaysoft.syncomusic",
+    "sha256_cert_fingerprints": [
+      "82:24:FA:40:AC:44:08:66:AA:8B:2D:C7:2A:E3:A8:1C:1D:89:0C:A2:1F:02:41:D4:18:D4:09:89:3C:22:20:26"
+    ]
+  }
+}]
